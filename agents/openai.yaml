@@ -1,0 +1,7 @@
+interface:
+  display_name: "PBL 수업 설계기"
+  short_description: "토론·탐색·글쓰기 기반 PBL 수업을 설계하는 스킬"
+  default_prompt: "Use $pbl-lesson-designer for the PBL lesson itself: driving question, inquiry phases, collaboration, artifacts, and facilitation. If the user wants a bundled package with assessment or visual modules, hand off to the package skill."
+version: 1
+policy:
+  allow_implicit_invocation: true
