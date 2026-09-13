@@ -1,7 +1,7 @@
 # pbl-lesson-designer 점검 및 고도화 계획안
 
 > 작성일: 2026-07-06 · 대상: `~/.codex/skills/pbl-lesson-designer` (SKILL.md + references 6종, 총 536줄 전수 검토)
-> 상태: **실행 완료 (2026-07-06)** — 잔여: validation scenario 실전 1회(다음 PBL 요청 시), 03 영어교과군 요약 추가(수요 시)
+> 상태(2026-09-13 확인): **부분 완료·보관** — Phase 1~3 산출물 반영(eebcefe, 2026-07-06). 잔여: Phase 1 샘플 요청·Phase 2 초등·중학 스모크 검증 기록 없음, Phase 3 validation scenario 미실행, 03 영어교과군 요약 미추가.
 > 실사 정정: 원본 PDF는 바탕화면에서 이미 소실 → OneDrive 내부에서 완전판 6종(03 영어 포함) 발견·Vault 아카이브 완료. 기존 뱅크의 04/05 번호는 실제와 뒤바뀌어 있었음(04=과학, 05=사회)
 
 ## 1. 스킬 개요
